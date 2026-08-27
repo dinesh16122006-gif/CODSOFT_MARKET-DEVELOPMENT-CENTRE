@@ -2,27 +2,29 @@
 # MARKET DEVELOPMENT CENTRE - Git Ignore
 # ============================================
 
-# Java compiled files
-*.class
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+*.local
 
-# Node.js runtime data (created automatically by server.js)
-data/
-
-# Log files
-*.log
-
-# Environment variables
+# Environment variables (Never commit secrets!)
 .env
 .env.local
+.env.*.local
 
-# Temp files
-*.tmp
-test.txt
-push_output.txt
-
-# Netlify cache
+# Netlify & IDE
 .netlify/
-.netlify/state.json
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
 
 # OS files
 .DS_Store

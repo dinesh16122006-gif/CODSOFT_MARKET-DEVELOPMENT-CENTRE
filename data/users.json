@@ -1,0 +1,34 @@
+[
+  {
+    "id": "2518b2ce28d22685",
+    "name": "Customer",
+    "email": "9988776655@marketdc.in",
+    "phone": "9988776655",
+    "role": "buyer",
+    "authProvider": "otp",
+    "token": "66aebf51e95719871c22708ec58c6b695ee8d4c5bdc0b4892ef7462731321c9d",
+    "createdAt": "2026-08-18T16:29:47.681Z"
+  },
+  {
+    "id": "ef9aa97140ca7818",
+    "name": "Ramesh Delivery",
+    "email": "delivery.test@marketdc.in",
+    "phone": "",
+    "role": "delivery_partner",
+    "authProvider": "google",
+    "googleId": "mock_google_id_1787071006703",
+    "avatar": "",
+    "token": "350041562cd8b0ca802973a459454221b197648e0bd7a0ca4235df7953c4c27e",
+    "createdAt": "2026-08-18T16:36:46.703Z"
+  },
+  {
+    "id": "e9c817a62cbfbece",
+    "name": "Customer",
+    "email": "8098097501@marketdc.in",
+    "phone": "8098097501",
+    "role": "buyer",
+    "authProvider": "otp",
+    "token": "df3bf10b4c8cc4cd22f508ad9d3266e093ba4c5988af3877256dc7c1d15c3723",
+    "createdAt": "2026-08-24T14:34:28.093Z"
+  }
+]
